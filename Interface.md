@@ -1,20 +1,27 @@
-## Administration Interface:
-ECAD PHP File viewer     logout
-user: admin     change password
+## Administration Interface
+ECAD PHP File viewer _____ logout
+
+user: admin _____ change password
 
 users:
-	username / quantity / edit   /   delete
-	user0	0GB		edit		delete
-	user1	0GB		edit		delete
-	user2	0GB		edit		delete
+
+	username / edit   /   delete
+
+	user0	edit		delete
+
+	user1	edit		delete
+
+	user2	edit		delete
 
 create user
 ## User Interface
-ECAD PHP File viewer     logout
-user: user0     change password
+ECAD PHP File viewer ____ logout
+
+user: user0 ____ change password
 
 upload
 path: root /
+
 
 20 kb test.txt
 Folder test
