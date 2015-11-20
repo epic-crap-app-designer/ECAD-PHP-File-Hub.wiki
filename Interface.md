@@ -1,31 +1,5 @@
 ## Administration Interface
-ECAD PHP File viewer _____ logout
-
-user: admin _____ change password
-
-users:
-
-	username / edit   /   delete
-
-	user0	edit		delete
-
-	user1	edit		delete
-
-	user2	edit		delete
-
-create user
+![](http://www.epiccad.at/images/Projects/ECAD_PHP_File_viewer/Picture_2015-11-20_um_11.28.33.png)
 ## User Interface
-ECAD PHP File viewer ____ logout
-
-user: user0 ____ change password
-
-upload
-path: root /
-
-
-20 kb test.txt
-Folder test
-
-2 Objects
-
+![](http://www.epiccad.at/images/Projects/ECAD_PHP_File_viewer/Picture_2015-11-20_um_11.25.04.png)
 
