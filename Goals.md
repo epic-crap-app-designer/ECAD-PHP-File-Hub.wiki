@@ -1,10 +1,14 @@
-Version 0.1.09
- - user administration (partly done)
- - file upload (not done)
- - file download (done)
- - file and folder administration (not done)
- - file sharing with other users (not done)
+Version 0.1.18b
 
- 
+Done:
+- file upload
+- file download
+- file administration (change filename / folder name, delete file / folder)
+- user administration
+- administrative file viewer (file viewer for administrators)
 
- - Short link generator for shared folders
+Not done:
+- public file sharing
+- file sharing with other users
+- mount shares in directories
+- mounting from shares for a user via administrators
