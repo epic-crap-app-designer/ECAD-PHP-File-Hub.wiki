@@ -6,9 +6,10 @@ Done:
 - file administration (change filename / folder name, delete file / folder)
 - user administration
 - administrative file viewer (file viewer for administrators)
+- system to share files between users
 
 Not done:
 - public file sharing
-- file sharing with other users
 - mount shares in directories
-- mounting from shares for a user via administrators
+- pinning shares to the home page
+- pinning shares to the home page via the administrator
