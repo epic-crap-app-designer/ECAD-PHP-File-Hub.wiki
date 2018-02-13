@@ -1,4 +1,21 @@
-### System Wide Configuration in config.php
+## System Wide Configuration in config.php
+
+
+datarootpath
+
+firstInstallationVersion
+
+firstInstallationID
+
+log_fileUpload
+
+allowAllCharactersInObjectNames
+
+
+
+
+
+### next will be available with version 0.2.04
 
 show_password_reset_button
 
