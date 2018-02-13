@@ -15,4 +15,5 @@ Not done:
 - auto update
 - pinning shares to the home page
 - pinning shares to the home page via the administrator
+- upload of files that would exceed the execution time of PHP
 - mount shares in directories
