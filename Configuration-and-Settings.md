@@ -1,4 +1,4 @@
-### System Wide Configuration
+### System Wide Configuration in config.php
 
 show_password_reset_button
 
