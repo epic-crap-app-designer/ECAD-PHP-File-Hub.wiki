@@ -10,6 +10,9 @@ Done:
 
 Not done:
 - public file sharing
-- mount shares in directories
+- password reset via email
+- quick login
+- auto update
 - pinning shares to the home page
 - pinning shares to the home page via the administrator
+- mount shares in directories
