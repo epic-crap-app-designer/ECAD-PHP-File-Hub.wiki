@@ -11,6 +11,10 @@ log_fileUpload
 
 allowAllCharactersInObjectNames
 
+### optional:
+
+show_ecad_php_version_on_title
+
 
 
 
