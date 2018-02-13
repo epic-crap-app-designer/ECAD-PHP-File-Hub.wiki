@@ -1,0 +1,1 @@
+Will be added with the release of version 0.2.04
