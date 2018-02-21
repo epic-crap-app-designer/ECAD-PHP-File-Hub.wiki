@@ -7,12 +7,12 @@ Done:
 - user administration
 - administrative file viewer (file viewer for administrators)
 - system to share files between users
+- quick login
+- auto update
 
 Not done:
 - public file sharing
 - password reset via email
-- quick login
-- auto update
 - pinning shares to the home page
 - pinning shares to the home page via the administrator
 - upload of files that would exceed the execution time of PHP
