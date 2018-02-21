@@ -6,7 +6,6 @@ The program will then install all needed configurations, and a standard user.
 
 Administratior: usr:admin pw:admin
 
-Test user: usr:user0 pw:admin
 
 The folder ECAD PHP fileviewer X data will be created, in it you can find the acces restiction file (.htaccess), and the folders users and shares.
 
